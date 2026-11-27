@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover local service providers and contact professionals for everyday needs.">
+
+    <title>LocalConnect | Find Local Services</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+
+           <a href="index.html" class="brand" aria-label="LocalConnect home">
+    <svg
+        class="brand-logo"
+        viewBox="0 0 40 40"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true">
+
+        <path
+            d="M20 35 C16 29 7 22 7 15 A13 13 0 1 1 33 15 C33 22 24 29 20 35Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linejoin="round"/>
+
+        <path
+            d="M12 18 L20 11 L28 18 M15 17 V24 H25 V17"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </svg>
+
+    <span class="brand-name">LocalConnect<span class="brand-dot">.</span></span>
+</a>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="navLinks">
+                Menu
+            </button>
+
+            
+<div class="nav-links" id="navLinks">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="index.html#how-it-works">How it works</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact</a>
+
+  <a href="login.html" class="nav-auth-link">Log In</a>
+  <a href="signup.html" class="nav-signup-link">Sign Up</a>
+</div>
+
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">YOUR LOCAL SERVICE DIRECTORY</p>
+
+                <h1>Good help is closer than you think.</h1>
+
+                <p class="hero-description">
+                    Find local professionals for repairs, cleaning,
+                    tutoring and everyday household needs.
+                    Explore provider details and contact them directly.
+                </p>
+
+                <form class="search-form" id="searchForm" role="search">
+
+                    <label for="serviceSearch">
+                        What service do you need?
+                    </label>
+
+                    <div class="search-controls">
+
+                        <input
+                            type="search"
+                            id="serviceSearch"
+                            name="service"
+                            placeholder="Try plumber or electrician"
+                            autocomplete="off">
+
+                        <button type="submit" class="button button-primary">
+                            Find services
+                        </button>
+
+                    </div>
+
+                    <p
+                        id="searchMessage"
+                        class="form-message"
+                        role="status"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+            <aside class="hero-note">
+
+                <p class="eyebrow">A SIMPLER WAY TO FIND HELP</p>
+
+                <h2>Start with what you need.</h2>
+
+                <p>
+                    Browse service categories, review provider
+                    information and find contact details in one place.
+                </p>
+
+                <a href="services.html" class="text-link">
+                    Explore all services
+                </a>
+
+            </aside>
+
+        </section>
+
+
+        <!-- Services Section -->
+        <section class="section container" id="services">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">BROWSE THE DIRECTORY</p>
+
+                <h2>What can we help you find?</h2>
+
+                <p>
+                    Choose a category to explore available services.
+                </p>
+
+            </div>
+
+            <div class="service-grid" id="serviceGrid">
+
+                <!-- Plumbing -->
+                <a
+                    class="service-item"
+                    href="services.html?category=plumbing">
+
+                    <span class="service-number">01</span>
+
+                    <h3>Plumbing</h3>
+
+                    <p>
+                        Water supply, taps and household pipe repairs.
+                    </p>
+
+                    <span class="text-link">Explore category</span>
+
+                </a>
+
+                <!-- Electrical -->
+                <a
+                    class="service-item"
+                    href="services.html?category=electrical">
+
+                    <span class="service-number">02</span>
+
+                    <h3>Electrical</h3>
+
+                    <p>
+                        Lighting, wiring and electrical maintenance.
+                    </p>
+
+                    <span class="text-link">Explore category</span>
+
+                </a>
+
+                <!-- Home Cleaning -->
+                <a
+                    class="service-item"
+                    href="services.html?category=cleaning">
+
+                    <span class="service-number">03</span>
+
+                    <h3>Home cleaning</h3>
+
+                    <p>
+                        Help with routine home cleaning tasks.
+                    </p>
+
+                    <span class="text-link">Explore category</span>
+
+                </a>
+
+                <!-- Tutoring -->
+                <a
+                    class="service-item"
+                    href="services.html?category=tutoring">
+
+                    <span class="service-number">04</span>
+
+                    <h3>Tutoring</h3>
+
+                    <p>
+                        Find educational support for different subjects.
+                    </p>
+
+                    <span class="text-link">Explore category</span>
+
+                </a>
+
+                <!-- Painting -->
+                <a
+                    class="service-item"
+                    href="services.html?category=painting">
+
+                    <span class="service-number">05</span>
+
+                    <h3>Painting</h3>
+
+                    <p>
+                        Explore home painting and decorating services.
+                    </p>
+
+                    <span class="text-link">Explore category</span>
+
+                </a>
+
+                <!-- General Repairs -->
+                <a
+                    class="service-item"
+                    href="services.html?category=repairs">
+
+                    <span class="service-number">06</span>
+
+                    <h3>General repairs</h3>
+
+                    <p>
+                        Help with everyday household maintenance.
+                    </p>
+
+                    <span class="text-link">Explore category</span>
+
+                </a>
+
+            </div>
+
+            <p class="empty-message" id="emptyMessage" hidden>
+                No categories match your search. Try another service name.
+            </p>
+
+            <div class="section-heading">
+                <a href="services.html" class="button button-primary">
+                    View all service providers
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- How It Works -->
+        <section class="section how-section" id="how-it-works">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">GETTING STARTED</p>
+
+                    <h2>From search to contact</h2>
+
+                </div>
+
+                <div class="steps-list">
+
+                    <article class="step">
+
+                        <span>01</span>
+
+                        <div>
+                            <h3>Choose a service</h3>
+
+                            <p>
+                                Search the directory for the help you need.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="step">
+
+                        <span>02</span>
+
+                        <div>
+                            <h3>Review providers</h3>
+
+                            <p>
+                                Check provider details and available
+                                contact information.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="step">
+
+                        <span>03</span>
+
+                        <div>
+                            <h3>Get in touch</h3>
+
+                            <p>
+                                Contact a provider directly to discuss
+                                your requirements.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section container about-section" id="about">
+
+            <div>
+
+                <p class="eyebrow">ABOUT LOCALCONNECT</p>
+
+                <h2>Local services, easier to discover.</h2>
+
+            </div>
+
+            <p>
+                LocalConnect is a local service marketplace project
+                designed to help people discover service providers,
+                understand their offerings and find ways to contact them.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="index.html" class="brand">
+                LocalConnect<span>.</span>
+            </a>
+
+            <div class="footer-links">
+
+                <a href="services.html">Services</a>
+
+                <a href="contact.html">Contact</a>
+
+                <a href="privacy.html">Privacy Policy</a>
+
+                <a href="terms.html">Terms of Service</a>
+
+            </div>
+
+            <p>
+                &copy; <span id="currentYear">2026</span>
+                LocalConnect. All rights reserved. <br> Your Local Needs, Our Trusted Solutions <br> A Student project | Developed by Sharma Krishna and Vaghela Maulik <br>    
+            </p>
+
+        </div>
+
+        
+    </footer>
+
+</body>
+</html>

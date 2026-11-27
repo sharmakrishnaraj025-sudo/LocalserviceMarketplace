@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | LocalConnect</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .contact-page {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 70px 24px 90px;
+        }
+
+        .contact-intro {
+            max-width: 650px;
+            margin-bottom: 40px;
+        }
+
+        .contact-intro h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(2.3rem, 5vw, 3.6rem);
+            line-height: 1.15;
+            margin-bottom: 18px;
+        }
+
+        .contact-intro p {
+            color: var(--muted, #66695F);
+            line-height: 1.8;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .contact-info,
+        .contact-form {
+            background: var(--surface, #EFEEE7);
+            border: 1px solid var(--border, #DAD9D0);
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            margin: 0 0 20px;
+        }
+
+        .contact-info p {
+            color: var(--muted, #66695F);
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-form label {
+            display: block;
+            margin: 18px 0 8px;
+            font-weight: 600;
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border, #DAD9D0);
+            border-radius: 4px;
+            background: #fff;
+            color: var(--text, #252822);
+            font: inherit;
+        }
+
+        .contact-form textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form input:focus-visible,
+        .contact-form select:focus-visible,
+        .contact-form textarea:focus-visible,
+        .contact-form button:focus-visible,
+        .back-home:focus-visible {
+            outline: 2px solid var(--focus, #8B9D72);
+            outline-offset: 3px;
+        }
+
+        .contact-form button {
+            margin-top: 22px;
+            padding: 13px 22px;
+            border: none;
+            border-radius: 4px;
+            background: var(--accent, #526044);
+            color: #fff;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background: var(--accent-hover, #3F4B34);
+        }
+
+        .form-message {
+            margin-top: 16px;
+            line-height: 1.6;
+        }
+
+        .back-home {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--accent, #526044);
+            text-underline-offset: 4px;
+        }
+
+        @media (max-width: 700px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 22px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    
+<header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+
+        <a href="index.html" class="brand" aria-label="LocalConnect home">
+            <svg
+                class="brand-logo"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true">
+
+                <path
+                    d="M20 35 C16 29 7 22 7 15 A13 13 0 1 1 33 15 C33 22 24 29 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linejoin="round"/>
+
+                <path
+                    d="M12 18 L20 11 L28 18 M15 17 V24 H25 V17"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </svg>
+
+            <span class="brand-name">
+                LocalConnect<span class="brand-dot">.</span>
+            </span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navLinks">
+            Menu
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="index.html#how-it-works">How it works</a>
+            <a href="index.html#about">About</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </div>
+
+    </nav>
+</header>
+
+    <main class="contact-page">
+
+        <!-- Introduction -->
+        <section class="contact-intro">
+            <h1>Let's Talk.</h1>
+            <p>
+                Have a question about LocalConnect or need help finding
+                a local service provider? Send us a message using the
+                contact form below.
+            </p>
+        </section>
+
+        <div class="contact-layout">
+
+            <!-- Contact Information -->
+            <section class="contact-info">
+                <h2>Contact Information</h2>
+
+                <p>
+                    <strong>About:</strong><br>
+                    LocalConnect helps people discover local service
+                    providers in one convenient place.
+                </p>
+
+                <p>
+                    <strong>Email:</strong><br>
+                    Add your project email address here
+                </p>
+
+                <p>
+                    <strong>Phone:</strong><br>
+                    Add your project contact number here
+                </p>
+
+                <p>
+                    <strong>Working Hours:</strong><br>
+                    Monday – Saturday
+                </p>
+            </section>
+
+            <!-- Contact Form -->
+            <section class="contact-form">
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+                    <label for="contactName">Full Name</label>
+                    <input
+                        type="text"
+                        id="contactName"
+                        name="name"
+                        placeholder="Enter your name"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <label for="contactEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <label for="contactSubject">Subject</label>
+                    <select id="contactSubject" name="subject" required>
+                        <option value="">Choose a subject</option>
+                        <option value="general">General Enquiry</option>
+                        <option value="services">Finding a Service</option>
+                        <option value="provider">Provider Enquiry</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="contactMessage">Your Message</label>
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                    <p
+                        id="contactFormMessage"
+                        class="form-message"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+                </form>
+            </section>
+
+        </div>
+
+        <a class="back-home" href="index.html">
+            &larr; Back to Home
+        </a>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="contactYear"></span> LocalConnect. All rights reserved.<br>Your Local Needs, Our Trusted Solutions<br> A Student project | Developed by Sharma Krishna and Vaghela Maulik<br></p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("contactYear").textContent =
+            new Date().getFullYear();
+
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("contactName").value.trim();
+            const email = document.getElementById("contactEmail").value.trim();
+            const subject = document.getElementById("contactSubject").value;
+            const message = document.getElementById("contactMessage").value.trim();
+            const status = document.getElementById("contactFormMessage");
+
+            if (!name || !email || !subject || !message) {
+                status.textContent = "Please complete all fields.";
+                return;
+            }
+
+            status.textContent =
+                "Your form is valid, but this website is not connected to a message server yet. Your message has not been sent.";
+        });
+    </script>
+
+</body>
+</html>

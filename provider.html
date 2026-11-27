@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="View local service provider details on LocalConnect.">
+
+    <title>Provider Details | LocalConnect</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+
+            <a href="index.html" class="brand" aria-label="LocalConnect home">
+                <svg class="brand-logo" viewBox="0 0 40 40"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M20 35 C16 29 7 22 7 15 A13 13 0 1 1 33 15 C33 22 24 29 20 35Z"
+                          fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <path d="M12 18 L20 11 L28 18 M15 17 V24 H25 V17"
+                          fill="none" stroke="currentColor" stroke-width="2"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="brand-name">LocalConnect<span class="brand-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    type="button" aria-expanded="false"
+                    aria-controls="navLinks">
+                Menu
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html" aria-current="page">Services</a>
+                <a href="index.html#how-it-works">How it works</a>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="container provider-page">
+
+        <a href="services.html" class="text-link back-link">
+            Back to services
+        </a>
+
+        <section class="provider-profile" id="providerProfile"
+                 aria-labelledby="providerName">
+
+            <p class="eyebrow">LOCAL SERVICE PROVIDER</p>
+
+            <h1 id="providerName">Loading provider...</h1>
+
+            <p class="provider-category" id="providerCategory"></p>
+
+            <p class="provider-description" id="providerDescription"></p>
+
+            <div class="provider-details">
+                <div>
+                    <span class="provider-detail-label">Service area</span>
+                    <p id="providerLocation"></p>
+                </div>
+
+                <div>
+                    <span class="provider-detail-label">Contact number</span>
+                    <p id="providerPhone">Phone : 9756423180</p>
+                </div>
+            </div>
+
+            
+
+            <a href="services.html" class="button button-primary">
+                Browse other providers
+            </a>
+
+        </section>
+
+        <section class="provider-not-found" id="providerNotFound" hidden>
+            <h1>Provider not found</h1>
+            <p>Please return to the services directory and select a provider.</p>
+            <a href="services.html" class="button button-primary">
+                Browse services
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">LocalConnect<span class="brand-dot">.</span></span>
+            </a>
+
+            <div class="footer-links">
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+            </div>
+
+            <p>&copy; <span id="currentYear">2026</span>
+                LocalConnect. All rights reserved.<br>Your Local Needs, Our Trusted Solutions<br> A Student project | Developed by Sharma Krishna and Vaghela Maulik<br></p>
+
+        </div>
+    </footer>
+
+</body>
+</html>

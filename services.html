@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Browse local service providers by service and location.">
+
+    <title>Find Services | LocalConnect</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+
+        <a href="index.html" class="brand" aria-label="LocalConnect home">
+            <svg class="brand-logo" viewBox="0 0 40 40"
+                 xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path
+                    d="M20 35 C16 29 7 22 7 15 A13 13 0 1 1 33 15 C33 22 24 29 20 35Z"
+                    fill="none" stroke="currentColor" stroke-width="2.2"/>
+                <path
+                    d="M12 18 L20 11 L28 18 M15 17 V24 H25 V17"
+                    fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="brand-name">LocalConnect<span class="brand-dot">.</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                type="button" aria-expanded="false"
+                aria-controls="navLinks">Menu</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="services.html" aria-current="page">Services</a>
+            <a href="index.html#how-it-works">How it works</a>
+            <a href="index.html#about">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="directory-intro container">
+        <p class="eyebrow">LOCAL SERVICE DIRECTORY</p>
+        <h1>Find the right professional for the job.</h1>
+        <p>
+            Explore service providers, filter by service or area,
+            and review their details before getting in touch.
+        </p>
+    </section>
+
+    <section class="directory container" aria-label="Service directory">
+
+        <form class="directory-filters" id="providerSearchForm">
+            <div class="filter-field">
+                <label for="providerSearch">Search providers</label>
+                <input type="search" id="providerSearch"
+                       placeholder="Name or service">
+            </div>
+
+            <div class="filter-field">
+                <label for="categoryFilter">Service category</label>
+                <select id="categoryFilter">
+                    <option value="">All categories</option>
+                    <option value="plumbing">Plumbing</option>
+                    <option value="electrical">Electrical</option>
+                    <option value="cleaning">Home cleaning</option>
+                    <option value="tutoring">Tutoring</option>
+                    <option value="painting">Painting</option>
+                    <option value="repairs">General repairs</option>
+                </select>
+            </div>
+
+            <div class="filter-field">
+                <label for="locationFilter">Area or locality</label>
+                <input type="search" id="locationFilter"
+                       placeholder="Enter an area">
+            </div>
+
+            <div class="filter-actions">
+                <button class="button button-primary" type="submit">
+                    Find providers
+                </button>
+                <button class="button button-secondary"
+                        type="button" id="clearFilters">
+                    Clear
+                </button>
+            </div>
+        </form>
+
+        <div class="directory-results">
+            <p id="providerCount" role="status" aria-live="polite">
+                Showing all demo providers.
+            </p>
+
+            <div class="provider-grid" id="providerGrid">
+
+                <!-- Provider 1: Plumbing -->
+                <article class="provider-item"
+                    data-name="Amit Sharma"
+                    data-category="plumbing"
+                    data-location="central area">
+
+                    <p class="provider-category">PLUMBING</p>
+                    <h2>Amit Sharma</h2>
+                    <p class="provider-description">
+                        For household plumbing and tap repairs.
+                    </p>
+                    <p class="provider-location">
+                        Service Available
+                    </p>
+
+                    <div class="provider-contact">
+                        <span class="provider-phone">Phone: 9756423180</span>
+                        <span class="demo-label"></span>
+                    </div>
+
+                    <a class="text-link provider-details-link"
+                       href="provider.html?id=amit">
+                        View provider details
+                    </a>
+                </article>
+
+                <!-- Provider 2: Electrical -->
+                <article class="provider-item"
+                    data-name="Neha Electrical Services"
+                    data-category="electrical"
+                    data-location="west area">
+
+                    <p class="provider-category">ELECTRICAL</p>
+                    <h2>Neha Electrical Services</h2>
+                    <p class="provider-description">
+                        For lighting and general electrical work.
+                    </p>
+                    <p class="provider-location">
+                        Service Available
+                    </p>
+
+                    <div class="provider-contact">
+                        <span class="provider-phone">Phone: 8765432103</span>
+                        <span class="demo-label"></span>
+                    </div>
+
+                    <a class="text-link provider-details-link"
+                       href="provider.html?id=neha-electrical">
+                        View provider details
+                    </a>
+                </article>
+
+                <!-- Provider 3: Home Cleaning -->
+                <article class="provider-item"
+                    data-name="Clean Home Team"
+                    data-category="cleaning"
+                    data-location="north area">
+
+                    <p class="provider-category">HOME CLEANING</p>
+                    <h2>Clean Home Team</h2>
+                    <p class="provider-description">
+                        For routine home cleaning services.
+                    </p>
+                    <p class="provider-location">
+                        Service Available
+                    </p>
+
+                    <div class="provider-contact">
+                        <span class="provider-phone">Phone: 8765489321</span>
+                        <span class="demo-label"></span>
+                    </div>
+
+                    <a class="text-link provider-details-link"
+                       href="provider.html?id=clean-home">
+                        View provider details
+                    </a>
+                </article>
+
+                <!-- Provider 4: Tutoring -->
+                <article class="provider-item"
+                    data-name="Priya Learning Centre"
+                    data-category="tutoring"
+                    data-location="central area">
+
+                    <p class="provider-category">TUTORING</p>
+                    <h2>Priya Learning Centre</h2>
+                    <p class="provider-description">
+                        For school subject tutoring.
+                    </p>
+                    <p class="provider-location">
+                        Service Available
+                    </p>
+
+                    <div class="provider-contact">
+                        <span class="provider-phone">Phone: 9587643214</span>
+                        <span class="demo-label"></span>
+                    </div>
+
+                    <a class="text-link provider-details-link"
+                       href="provider.html?id=priya-learning">
+                        View provider details
+                    </a>
+                </article>
+
+                <!-- Provider 5: Painting -->
+                <article class="provider-item"
+                    data-name="Colour Craft Painters"
+                    data-category="painting"
+                    data-location="south area">
+
+                    <p class="provider-category">PAINTING</p>
+                    <h2>Colour Craft Painters</h2>
+                    <p class="provider-description">
+                        For household painting projects.
+                    </p>
+                    <p class="provider-location">
+                        Service Available
+                    </p>
+
+                    <div class="provider-contact">
+                        <span class="provider-phone">Phone: 9878654532</span>
+                        <span class="demo-label"></span>
+                    </div>
+
+                    <a class="text-link provider-details-link"
+                       href="provider.html?id=colour-craft">
+                        View provider details
+                    </a>
+                </article>
+
+                <!-- Provider 6: General Repairs -->
+                <article class="provider-item"
+                    data-name="Everyday Repair Services"
+                    data-category="repairs"
+                    data-location="west area">
+
+                    <p class="provider-category">GENERAL REPAIRS</p>
+                    <h2>Everyday Repair Services</h2>
+                    <p class="provider-description">
+                       For common household maintenance.
+                    </p>
+                    <p class="provider-location">
+                        Service Available
+                    </p>
+
+                    <div class="provider-contact">
+                        <span class="provider-phone">Phone: 9378654512</span>
+                        <span class="demo-label"></span>
+                    </div>
+
+                    <a class="text-link provider-details-link"
+                       href="provider.html?id=everyday-repair">
+                        View provider details
+                    </a>
+                </article>
+
+            </div>
+
+            <div id="noProviders" class="no-providers" hidden>
+                <h2>No matching providers found</h2>
+                <p>Try another service or area, or clear your filters.</p>
+                <button class="button button-secondary"
+                        type="button" id="emptyClearFilters">
+                    Reset filters
+                </button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+
+        <a href="index.html" class="brand">
+            <span class="brand-name">LocalConnect<span class="brand-dot">.</span></span>
+        </a>
+
+        <div class="footer-links">
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+        </div>
+
+        <p>
+            &copy; <span id="currentYear">2026</span> LocalConnect.
+            All rights reserved.<br>Your Local Needs, Our Trusted Solutions<br> A Student project | Developed by Sharma Krishna and Vaghela Maulik<br>
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
